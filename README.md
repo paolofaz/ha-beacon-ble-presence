@@ -35,15 +35,19 @@ This integration does not replace the official iBeacon Tracker for broad discove
 
 The integration has been tested with **DX-CP27** devices configured in iBeacon mode, but it is designed around the standard Apple iBeacon manufacturer payload rather than that specific model.
 
-## Installation with HACS
+## Installation
 
-After this repository has been published on GitHub:
+The minimum Home Assistant version declared in `hacs.json` is **2026.3.0**.
 
-1. Open HACS in Home Assistant.
-2. Add `https://github.com/paolofaz/beacon-ble-presence` as a custom repository of type **Integration** if it is not yet in the HACS default store.
-3. Install **Beacon BLE Presence**.
-4. Restart Home Assistant.
-5. Go to **Settings -> Devices & services -> Add integration** and search for **Beacon BLE Presence**.
+### Marketplace (Home Assistant 2026.11 and later)
+
+1. Open **Settings → Marketplace**, select **Add from link**, and enter `https://github.com/paolofaz/ha-beacon-ble-presence`. Connect GitHub if prompted to add the custom repository.
+2. Open **Beacon BLE Presence**, select **Install**, and follow the setup wizard.
+
+### HACS (Home Assistant 2026.3–2026.10)
+
+1. Open **HACS → ⋮ → Custom repositories**, add `https://github.com/paolofaz/ha-beacon-ble-presence`, and choose **Integration**.
+2. Install **Beacon BLE Presence**, restart Home Assistant, then add it under **Settings → Devices & services**.
 
 ## Manual installation
 
